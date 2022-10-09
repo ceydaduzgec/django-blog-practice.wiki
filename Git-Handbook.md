@@ -1,0 +1,1 @@
+Will contain basics of Git for the project
