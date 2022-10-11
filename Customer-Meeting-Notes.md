@@ -1,1 +1,1 @@
-Will contain weekly customer meeting notes
+## Week 1
