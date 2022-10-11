@@ -3,16 +3,15 @@ This is my project page for the SWE 573 project, supervised by [Suzan Üsküdarl
 Further information will be added in the next weeks. 
 
 
-## Research:
-- Git as a version management system
-- Wikidata
-
-## Continuous Effort Tracking
-
-## Customer Meeting Notes
+### Research:
+- [Git Handbook](https://github.com/ceydaduzgec/SWE573/wiki/Git-Handbook)
+- [Wikidata](https://github.com/ceydaduzgec/SWE573/wiki/Wikidata)
 
 ## Weekly Progress:
-- Week #1 (13-10-2022)
+- [Week 1](https://github.com/ceydaduzgec/SWE573/wiki/Weekly-Progress-Report)
+
+## Customer Meeting Notes
+- [Week 1](https://github.com/ceydaduzgec/SWE573/wiki/Customer-Meeting-Notes#week-1)
 
 ## Requirements and Q&A
 - Requirements
