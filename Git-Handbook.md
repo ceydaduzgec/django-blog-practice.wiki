@@ -1,5 +1,3 @@
-# Git as a version management system
-
 ### Version control system:
 
 A Version Control System (VCS) keeps track of the status of the codebase when it is saved by saving we mean pushing to the repository in Git. By keeping track of the codebase, it allows you to revert files back to a previous state, revert the entire project back to a previous state, review changes made over time, see who last modified something that might be causing a problem, who introduced an issue and when, and more.
