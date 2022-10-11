@@ -47,6 +47,20 @@ And if someone else changes this remote you need to get all the changes into you
 
 `git pull`
 
+#### Cheatsheet:
+To commit:
+
+`git checkout -b <branch_name>`
+
+`git add .`
+
+`git commit -m "Commit message"`
+
+`git push origin <branch_name>`
+
+To merge master into the branch:
+
+`git merge master`
 
 #### Useful links:
 - [Git For Ages 4 And Up](https://youtu.be/1ffBJ4sVUb4)
@@ -56,3 +70,4 @@ And if someone else changes this remote you need to get all the changes into you
 
 # Wikidata
 
+Wikidata is a data storage for semantic web.
