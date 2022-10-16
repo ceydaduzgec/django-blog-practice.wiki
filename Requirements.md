@@ -88,4 +88,13 @@
 - Is there an admin role? What admin can do and can't?
 
 ## 3 - Scenerios
-- 
+Suzan is an academic researcher who is passionate about collecting information from the social media. She likes to connect with her social network and interact with them, she chats with new people online. And she also likes to participate in physical meetings about her interest areas. She wants to create an online archive for herself to share with her network. But since she is using so many different social media platforms, she needs to store the information on different app's databases. She want to use only one app with her own database. 
+   - As a user, Suzan wants to have ownership of her own data.
+   - As a user, Suzan wants to discover more people with the same interest areas.
+   - As a user, Suzan wants to meet with people.
+
+
+Ceyda is a procrastinator who likes to waste time on social media when she have to work instead. She also likes to create archive for cafes, restaurant and art galleries she want to visit but always gets lost in the app.
+
+
+Miray is a remote-worker who want to discover new cafes to work around her.
