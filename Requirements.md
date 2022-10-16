@@ -7,57 +7,68 @@
 3- Scenerios
 
 
-## Draft of Requirements
+## 1 - Draft of Requirements
 
 
 ### User Requirements:
-1.2. A member shall be able to login with the email and password they had registered.
 
-1.3. A member shall be able to change their password using their e-mail address and old password.
+#### Sign-in
+- Users should be able to register with an email and a password.
+- Users should be able to register with an [POD](https://www.freecodecamp.org/news/an-introduction-to-solid-tim-berners-lees-new-re-decentralized-web-25d6b78c523b/).
+- Users should be able to login with the email and password they had registered.
+- Users should be able to login with their POD credentials.
+- Users should be able to change their password using their e-mail address and old password.
+- Users should be able to change their password via a link sent to their registered e-mail by the system.
+- Users should be able to logout.
+- Users should be able to sign out from the system.
 
-1.4. A member shall be able to change their password via a link sent to their registered e-mail by the system.
-
-1.5. A logged-in member shall be able to logout.
-
-- A member shall be able to report recipes and comments.
-- A member shall be able to set the information in their profile to be public to all members or public to their followers. In that case, their information shall be visible to other members based on their choice.
-
-- Users should be provided with recommendations based on their preferences and restrictions.
-- Users can create their own profile and fill their personal information.
-- Users may tag posts using wikiData.
-- Recommended meals can be categorized like breakfast, lunch, dinner etc.
-- Users are able to edit and delete posts.
-- Users should be able to follow other users activities.
-- Users should be able to communicate about posts they share.
+#### Profile
+- Users can create their own account and fill their personal information.
+- Users should be able to update their accounts.
+- Users should be able to report inappropriate posts and users.
+- Users should be able to set the information in their account to be public or private.
 - Users are able to set their privacy level. For example, who can see what they post or not.
-- Users are able to delete their accounts but still hold the recipes they created in the database.
-- Users are able to search for other users or food providers.
-- Users should have a dashboard where they can see their daily, weekly activities in terms of nutrients they take.
-- Users shall be able to sign out from the system.
-- Users shall be able to create posts.
-- Users shall be able to delete their posts.
-- Users shall be able to update all the posts they created.
-- Users shall be able to view the posts they created and liked.
-- Users shall be able to update their profiles.
-- Users shall be able to view their friend's posts.
-- Users shall be able to like or dislike posts.
-- Users shall be able to add comments to the comment section of the posts.
-- Users shall be able to delete their comments.
-- Users shall be able to search for posts.
+- Users are able to delete their accounts but still hold the posts they created in the database.
+- Users should be able to store their own information on their own database.
+- Users should be able to give or grant access to their information.
+
+#### User's Posts
+- Users should be able to create posts.
+- Users should be able to tag posts.
+- Users should be able to select category of post while creating.
+- Users should be able to edit their posts.
+- Users should be able to delete their posts.
+- Users should be able to view the posts they created and liked.
+- Users should have draft box to save unfinished posts.
+
+#### Post Feed
+- Users should be able to like or dislike posts.
+- Users should be able to add comments to the comment section of the posts.
+- Users should be able to edit their comments.
+- Users should be able to delete their comments.
+- Users should be able to follow other users activities.
+- Users should be able to view the posts of people they follow.
+- Users should be able to communicate with other users.
+- Users should be able to filter the posts on the feed by category.
+- Users should be able see recommendations page.
+- Users should be provided with recommendations based on their preferences and restrictions.
+- Users should be able to search for other users or posts.
+- Users should have a feed where they can see their daily, weekly activities.
+- Users should be able to copy the link of a post.
 
 ### System Requirements:
-- The system shall require email confirmation on signup.
-- The system shall provide users with a password recovery mechanism.
-- The system shall recommend posts to users.
-- The system shall be available in all languages.
-- The system shall have a web application.
-- The system shall keep passwords, encrypted in the database.
+- The system should require email confirmation on signup.
+- The system should provide users with a password recovery mechanism.
+- The system should recommend posts to users.
+- The system should be available in all languages.
+- The system should have a web application.
+- The system should keep passwords, encrypted in the database.
 
 
 
 
-## Elicitation questions
+## 2 - Elicitation questions
 -
 
-## Scenerios
+## 3 - Scenerios
 - 
