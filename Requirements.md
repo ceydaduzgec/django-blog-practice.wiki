@@ -65,10 +65,27 @@
 - The system should keep passwords, encrypted in the database.
 
 
-
-
 ## 2 - Elicitation questions
--
+- What's the problem or need that this application will address?
+- Who are the stakeholders in this project?
+- On which platform will the application run (is it a mobile/web application)?
+- Should this application be responsive to mobile?
+- How many people are expected to use this application?
+- Who can join the system?
+- What will be the contents of the "my account" section?
+- What will happen in case of misconduct, abuse, or disagreement?
+- Is there a ban or report system? How does it work?
+- Can users recover their passwords?
+- Does system access to the location of the user?
+- What will be the sections in the app that users can navigate?
+- Does the app have a friendship/following mechanism among profiles?
+- How can the users have ownership of their own data?
+- How can the users interact with the posts?
+- How many post categories there will be?
+- Can users create new category types?
+- Is there any similar app?
+- How will the users interact with each other?
+- Is there an admin role? What admin can do and can't?
 
 ## 3 - Scenerios
 - 
