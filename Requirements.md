@@ -95,11 +95,11 @@ Suzan is an academic researcher who is passionate about collecting information f
 
 
 Ceyda is a procrastinator who likes to waste time on social media when she have to work instead. She sees a lot of posts unrelated to her. She also likes to create archive for cafes, restaurant and art galleries she want to visit but always gets lost in the apps and can't find anything that she saves in the sea of posts.
-     - As a user, Ceyda wants to organize her archive in a logical structure. 
-     - As a user, Ceyda wants to see related posts with the locations she saved.
-     - As a user, Ceyda wants to see only the posts that are in the interest area of hers.
+   - As a user, Ceyda wants to organize her archive in a logical structure. 
+   - As a user, Ceyda wants to see related posts with the locations she saved.
+   - As a user, Ceyda wants to see only the posts that are in the interest area of hers.
 
 
 Miray is a remote-worker who want to discover new cafes to work around her. Even though she saves a lot of locations while she is surfing on the web, she can't find their locations instantly.
-     - As a user, Miray wants to see the cafes that she saved near her.
-     - As a user, Miray want to discover new cafes based on the ones she likes.
+   - As a user, Miray wants to see the cafes that she saved near her.
+   - As a user, Miray want to discover new cafes based on the ones she likes.
