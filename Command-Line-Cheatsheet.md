@@ -16,6 +16,8 @@
 ## Postgresql
 `psql -d <db_name> - enter postgresql command line
 
+`\dt`-show tables
+
 `create database <db_name>;` - CREATE DATABASE
 
 `create user <username> superuser;` - CREATE ROLE
