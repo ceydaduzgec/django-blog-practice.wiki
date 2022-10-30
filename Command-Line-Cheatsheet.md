@@ -12,3 +12,12 @@
 `docker-compose run --rm sole django-admin startapp <app_name>`
 
 `docker-compose up`
+
+## Postgresql
+`psql -d <db_name> - enter postgresql command line
+
+`create database <db_name>;` - CREATE DATABASE
+
+`create user <username> superuser;` - CREATE ROLE
+
+`alter user <username> with password <password>;` - ALTER ROLE
