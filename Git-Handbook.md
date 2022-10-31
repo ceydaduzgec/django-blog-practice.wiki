@@ -68,9 +68,15 @@
 
 `git branch -d <branch_name>`
 
+- Delete branch remotely
+
+`git push origin --delete <remote_branch_name>`
+
 - Undo commits:
 
 `git revert <commit_id>` - shift + q to exit
+
+
 
 
 ## For signing a commit: 
