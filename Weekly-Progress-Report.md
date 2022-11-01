@@ -23,6 +23,16 @@
 
 | Type                       | Duration (hr)        | Task                                                             |
 | -------------------------- |:--------------------:|---------------------------------------------------------------   |
-| Mockup model               |  2                   | Research mockup website, design screen                           |
-| Infrastructure issues      |  2                   | Add signature for commit, lock master branch, try cookiecutter   |
+| Implementation             |  2                   | Research mockup website, design screen                           |
+| Implementation             |  2                   | Add signature for commit, lock master branch, try cookiecutter   |
 | TOTAL                      |  4                   |                                                                  |
+
+## Week 4 - 01.11.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  1                  | Django setup                          |
+| Implementation     |  3                  | Docker setup                          |
+| Implementation     |  3                  | Postgresql setup                      |
+| Documentation      |  1                  | Edit Git commands page.               |
+| TOTAL              |  8                  |                                       |
