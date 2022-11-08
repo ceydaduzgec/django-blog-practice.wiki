@@ -36,3 +36,11 @@
 | Implementation     |  3                  | Postgresql setup                      |
 | Documentation      |  1                  | Edit Git commands page.               |
 | TOTAL              |  8                  |                                       |
+
+## Week 5 - 08.11.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  2                  | Bug fixes                             |
+| Documentation      |  1                  | Requirements.                         |
+| TOTAL              |  3                  |                                       |
