@@ -44,3 +44,19 @@
 | Implementation     |  2                  | Bug fixes                             |
 | Documentation      |  1                  | Requirements.                         |
 | TOTAL              |  3                  |                                       |
+
+## Week 6 - 15.11.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  2                  | Github action and templates           |
+| Documentation      |  1                  | Update documentation                  |
+| TOTAL              |  3                  |                                       |
+
+## Week 7 - 22.11.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  2                  | Bug fixes of Github actions           |
+| Implementation     |  4                  | Edit models and views                 |
+| TOTAL              |  6                  |                                       |
