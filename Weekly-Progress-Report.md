@@ -60,3 +60,35 @@
 | Implementation     |  2                  | Bug fixes of Github actions           |
 | Implementation     |  4                  | Edit models and views                 |
 | TOTAL              |  6                  |                                       |
+
+## Week 8 - 29.11.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  6                  | Refactor models and add new models    |
+| TOTAL              |  6                  |                                       |
+
+## Week 9 - 06.12.2022: No changes due to business trip
+
+## Week 10 - 13.12.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  7                  | Research about tests and write tests  |
+| TOTAL              |  7                  |                                       |
+
+
+## Week 11 - 20.12.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  10                 | Change the frontend design and start on profile page |
+| Implementation     |  3                  | Add search functionality               |
+| TOTAL              |  13                  |                                       |
+
+## Week 12 - 27.12.2022:
+
+| Type               | Duration (hr)       | Task                                  |
+| ------------------ |:------------------: |------------------------------------   |
+| Implementation     |  12                | Research about AWS and deploy the app |
+| TOTAL              |  12                 |                                       |
