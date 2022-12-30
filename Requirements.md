@@ -12,13 +12,13 @@
 
 ## 1 - Glossary:
 
-**Admin:** The user role for people who has all authorization to use admin panel to make changes on the database including deleting posts and users, changing user roles. 
+**Admin:** The user role for people who has all authorization to use admin panel to make changes on the database including deleting glimpses and users, changing user roles. 
 
 **Discover:** The page for list of recommended glimpses for the specific user.
 
 **Feed:** The page for list of followed user's glimpses.
 
-**Glimpse:** A glimpse is a collection of data in a certain format that consists of a title, caption, URL and image.
+**Glimpse:** A glimpse is a collection of data in a certain format that consists of a title, description, URL and category.
 
 **Guest:** A user role for people who doesn't log in to the system.
 
@@ -46,32 +46,31 @@
 - Users should be able to sign out from the system.
 - Users should be able to create their own account and fill their personal information.
 - Users should be able to update their accounts.
-- Users should be able to report inappropriate posts and users.
-- Users should be able to set the information in their account to be public or private.
-- Users are able to set their privacy for each post.
+- Users should be able to report inappropriate glimpses and users.
+- Users should be able to set the information in their account to be public or private or draft.
+- Users are able to set their privacy for each glimpse.
 - Users are able to delete their accounts.
-- Users should be able to create, edit and delete posts.
-- Users should be able to tag posts.
-- Users should be able to select category of post while creating.
-- Users should be able to view the posts they created and liked.
-- Users should have draft box to save unfinished posts.
-- Users should be able to like or dislike posts.
-- Users should be able to add comments to the comment section of the posts.
+- Users should be able to create, edit and delete glimpses.
+- Users should be able to tag glimpses.
+- Users should be able to select category of glimpse while creating.
+- Users should be able to view the glimpses they created and liked.
+- Users should have draft box to save unfinished glimpses.
+- Users should be able to like or dislike glimpses.
+- Users should be able to add comments to the comment section of the glimpses.
 - Users should be able to edit and delete their comments.
 - Users should be able to follow other users activities.
-- Users should be able to view the posts of people they follow.
-- Users should be able to filter the posts on the feed by category.
+- Users should be able to view the glimpses of people they follow.
+- Users should be able to filter the glimpses on the feed by category.
 - Users should be able see recommendations page.
 - Users should be provided with recommendations based on their preferences and restrictions.
-- Users should be able to search for other users or posts.
+- Users should be able to search for other users or glimpses.
 - Users should have a feed where they can see their daily, weekly activities.
-- Users should be able to copy the link of a post.
 
 ### System Requirements:
 - The system should allow three kind of users to surf: admin, registered, guest.
 - The system should require email confirmation on signup.
 - The system should provide users with a password recovery mechanism.
-- The system should recommend posts to users.
+- The system should recommend glimpses to users.
 - The system should be available in all languages.
 - The system should have a web application.
 - The system should keep passwords, encrypted in the database.
@@ -98,8 +97,8 @@
 - What will be the sections in the app that users can navigate?
 - Does the app have a friendship/following mechanism among profiles?
 - How can the users have ownership of their own data?
-- How can the users interact with the posts?
-- How many post categories there will be?
+- How can the users interact with the glimpses?
+- How many glimpse categories there will be?
 - Can users create new category types?
 - Is there any similar app?
 - How will the users interact with each other?
@@ -113,10 +112,10 @@ Suzan is an academic researcher who is passionate about collecting information f
    - As a user, Suzan wants to meet with people.
 
 
-Ceyda is a procrastinator who likes to waste time on social media when she have to work instead. She sees a lot of posts unrelated to her. She also likes to create archive for cafes, restaurant and art galleries she want to visit but always gets lost in the apps and can't find anything that she saves in the sea of posts.
+Ceyda is a procrastinator who likes to waste time on social media when she have to work instead. She sees a lot of glimpses unrelated to her. She also likes to create archive for cafes, restaurant and art galleries she want to visit but always gets lost in the apps and can't find anything that she saves in the sea of glimpses.
    - As a user, Ceyda wants to organize her archive in a logical structure. 
-   - As a user, Ceyda wants to see related posts with the locations she saved.
-   - As a user, Ceyda wants to see only the posts that are in the interest area of hers.
+   - As a user, Ceyda wants to see related glimpses with the locations she saved.
+   - As a user, Ceyda wants to see only the glimpses that are in the interest area of hers.
 
 
 Miray is a remote-worker who want to discover new cafes to work around her. Even though she saves a lot of locations while she is surfing on the web, she can't find their locations instantly.
