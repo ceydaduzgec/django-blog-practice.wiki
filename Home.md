@@ -8,10 +8,8 @@ Further information will be added in the next weeks. Current pages:
 - [Weekly Reports](https://github.com/ceydaduzgec/SWE573/wiki/Weekly-Progress-Report)
 - [Requirements](https://github.com/ceydaduzgec/SWE573/wiki/Requirements)
 - [Mockup](https://github.com/ceydaduzgec/SWE573/files/9861611/New.Project.pdf)
-- [Project management]()
+- [Project management](https://github.com/users/ceydaduzgec/projects/1)
 - [UML diagram]()
-- [API and Documentation]()
-- [Test Scenarios]()
 
 ## Milestones
 - [x] Milestone 1 - 8.11.2022 Requirements and basic web application infrastructure with login
