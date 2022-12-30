@@ -68,23 +68,23 @@
 | Implementation     |  6                  | Refactor models and add new models    |
 | TOTAL              |  6                  |                                       |
 
-## Week 9 - 06.12.2022: No changes due to business trip
+## Week 9 - 06.12.2022: 
+
+No changes due to business trip
 
 ## Week 10 - 13.12.2022:
 
-| Type               | Duration (hr)       | Task                                  |
-| ------------------ |:------------------: |------------------------------------   |
-| Implementation     |  7                  | Research about tests and write tests  |
-| TOTAL              |  7                  |                                       |
+No changes due to business trip
 
 
 ## Week 11 - 20.12.2022:
 
 | Type               | Duration (hr)       | Task                                  |
 | ------------------ |:------------------: |------------------------------------   |
-| Implementation     |  10                 | Change the frontend design and start on profile page |
-| Implementation     |  3                  | Add search functionality               |
-| TOTAL              |  13                  |                                       |
+| Implementation     |  2                  | Research about tests and write tests  |
+| Implementation     |  5                  | Change the frontend design and start on profile page |
+| Implementation     |  3                  | Add search functionality              |
+| TOTAL              |  10                 |                                       |
 
 ## Week 12 - 27.12.2022:
 
