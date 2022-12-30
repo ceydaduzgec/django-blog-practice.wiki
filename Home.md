@@ -15,5 +15,5 @@ Further information will be added in the next weeks. Current pages:
 
 ## Milestones
 - [x] Milestone 1 - 8.11.2022 Requirements and basic web application infrastructure with login
-- [ ] Milestone 2 - 6.12.2022 Fundamental features, Dockerized, deployed
-- [ ] Milestone 3 - 27.12.2022 Complete features, Dockerized, deployed
+- [x] Milestone 2 - 6.12.2022 Fundamental features, Dockerized, deployed
+- [x] Milestone 3 - 27.12.2022 Complete features, Dockerized, deployed
