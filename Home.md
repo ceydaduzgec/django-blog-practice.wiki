@@ -6,6 +6,10 @@ It is a basic attempt to make a social media app but in a little bit different a
 This app is based on sharing URL's. So it acts as a database of links with a fancy interface and user interactions.
 It aims to connect people with similar interests to share their opinions about the other links and furthermore act on these links.
 
+Deployed app can be found here:
+
+[http://ec2-54-91-110-14.compute-1.amazonaws.com/](http://ec2-54-91-110-14.compute-1.amazonaws.com/)
+
 
 
 Further information will be added in the next weeks. Current pages:
