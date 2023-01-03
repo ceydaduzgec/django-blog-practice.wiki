@@ -21,7 +21,7 @@ Further information will be added in the next weeks. Current pages:
 - [Requirements](https://github.com/ceydaduzgec/SWE573/wiki/Requirements)
 - [Mockup](https://github.com/ceydaduzgec/SWE573/files/9861611/New.Project.pdf)
 - [Project management](https://github.com/users/ceydaduzgec/projects/1)
-- [UML diagram]()
+- [Final Deliverables](https://github.com/ceydaduzgec/SWE573/wiki/Deliverables)
 
 ## Milestones
 - [x] Milestone 1 - 8.11.2022 Requirements and basic web application infrastructure with login
